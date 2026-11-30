@@ -1,0 +1,121 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <meta name="description" content="Pradeep Kumar — Full Stack Developer building mobile applications and scalable digital products.">
+  <title>Pradeep Kumar | Full Stack Developer</title>
+  <style>
+    :root{--bg:#090d16;--panel:#111827;--panel2:#151f30;--text:#edf2fa;--muted:#a4b0c2;--line:#263247;--accent:#7c9cff;--accent2:#55d6be;--max:1120px}
+    *{box-sizing:border-box} html{scroll-behavior:smooth} body{margin:0;background:radial-gradient(ellipse at 80% 0%,#17233b 0,transparent 38%),var(--bg);color:var(--text);font:16px/1.65 Inter,ui-sans-serif,system-ui,-apple-system,Segoe UI,sans-serif}
+    a{color:inherit;text-decoration:none}.wrap{width:min(var(--max),calc(100% - 40px));margin:auto}
+    header{position:sticky;top:0;z-index:10;background:#090d16d9;backdrop-filter:blur(16px);border-bottom:1px solid #ffffff12}
+    nav{height:72px;display:flex;align-items:center;justify-content:space-between}.brand{font-weight:800;letter-spacing:-.04em;font-size:20px}.brand span{color:var(--accent)}
+    .navlinks{display:flex;gap:26px;color:var(--muted);font-size:14px}.navlinks a:hover{color:var(--text)}
+    .btn{display:inline-flex;align-items:center;gap:9px;padding:12px 18px;border-radius:10px;background:var(--accent);color:#08101f;font-weight:750;border:1px solid transparent;transition:.2s}.btn:hover{transform:translateY(-2px);filter:brightness(1.08)}.btn.secondary{background:transparent;border-color:var(--line);color:var(--text)}
+    .hero{padding:104px 0 88px;display:grid;grid-template-columns:1.35fr .65fr;gap:54px;align-items:center;min-height:570px}
+    .eyebrow{color:var(--accent2);font-size:13px;font-weight:800;letter-spacing:.16em;text-transform:uppercase}
+    h1{font-size:clamp(44px,7vw,76px);line-height:1.04;letter-spacing:-.06em;margin:18px 0 22px}.gradient{background:linear-gradient(100deg,#f2f5ff 15%,#8eaaff 65%,#55d6be);-webkit-background-clip:text;background-clip:text;color:transparent}
+    .lead{font-size:19px;color:var(--muted);max-width:660px}.actions{display:flex;gap:12px;flex-wrap:wrap;margin-top:30px}
+    .profile-card{border:1px solid var(--line);background:linear-gradient(145deg,#18243a,#101725);border-radius:24px;padding:28px;box-shadow:0 25px 80px #0005}
+    .avatar{width:76px;height:76px;border-radius:22px;display:grid;place-items:center;background:linear-gradient(135deg,#7c9cff,#55d6be);color:#07111e;font-size:28px;font-weight:900;margin-bottom:22px}
+    .profile-card h3{margin:0 0 5px;font-size:21px}.profile-card p{margin:0;color:var(--muted);font-size:14px}
+    .quickstats{display:grid;grid-template-columns:1fr 1fr;gap:12px;margin-top:25px}.stat{background:#ffffff08;border:1px solid #ffffff0c;border-radius:13px;padding:14px}.stat strong{display:block;font-size:20px}.stat span{font-size:12px;color:var(--muted)}
+    section{padding:76px 0;border-top:1px solid #ffffff0d}.section-head{max-width:700px;margin-bottom:32px}.kicker{color:var(--accent2);font-size:12px;text-transform:uppercase;letter-spacing:.15em;font-weight:800}h2{font-size:clamp(30px,4vw,42px);letter-spacing:-.04em;line-height:1.15;margin:9px 0 12px}.section-head p,.about-copy{color:var(--muted)}
+    .about-grid{display:grid;grid-template-columns:1fr 1fr;gap:32px}.about-copy{font-size:17px;margin:0}.highlight{border-left:2px solid var(--accent);padding:4px 0 4px 20px;color:#dce5f5}
+    .chips{display:flex;gap:10px;flex-wrap:wrap;margin-top:20px}.chip{padding:8px 12px;border:1px solid var(--line);border-radius:999px;color:#c8d4e8;background:#ffffff06;font-size:13px}
+    .skills-grid{display:grid;grid-template-columns:repeat(3,1fr);gap:15px}.skill{background:var(--panel);border:1px solid var(--line);border-radius:16px;padding:20px}.skill h3{margin:0 0 12px;font-size:16px}.skill p{margin:0;color:var(--muted);font-size:14px}
+    .tabs{display:flex;gap:10px;flex-wrap:wrap;margin-bottom:22px}.tab{font:inherit;cursor:pointer;padding:10px 16px;border-radius:999px;background:transparent;color:var(--muted);border:1px solid var(--line);transition:.2s}.tab:hover{color:var(--text)}.tab.active{background:var(--accent);color:#08101f;border-color:transparent;font-weight:700}.project[hidden]{display:none}
+    .projects{display:grid;grid-template-columns:repeat(2,1fr);gap:18px}.project{background:linear-gradient(150deg,var(--panel),#0e1522);border:1px solid var(--line);border-radius:18px;padding:24px;min-height:220px;display:flex;flex-direction:column}.project-top{display:flex;justify-content:space-between;gap:15px;align-items:center}.project h3{font-size:20px;margin:15px 0 8px}.project p{color:var(--muted);font-size:14px;margin:0 0 18px}.project .chips{margin-top:auto}.project .chips span{font-size:11px;padding:6px 9px}
+    .timeline{display:grid;gap:16px}.role-card{display:grid;grid-template-columns:190px 1fr;gap:25px;padding:23px;background:var(--panel);border:1px solid var(--line);border-radius:16px}.role-card .date{color:var(--accent2);font-size:13px;font-weight:700}.role-card h3{margin:0 0 7px}.role-card p{margin:0;color:var(--muted);font-size:14px}
+    .contact{background:linear-gradient(135deg,#17243c,#111827);border:1px solid var(--line);border-radius:22px;padding:36px;display:flex;justify-content:space-between;gap:24px;align-items:center}.contact p{color:var(--muted);margin-bottom:0}.contact-actions{display:flex;gap:10px;flex-wrap:wrap}
+    footer{padding:28px 0;color:var(--muted);font-size:13px}.foot{display:flex;justify-content:space-between;gap:15px;flex-wrap:wrap}
+    @media(max-width:800px){.navlinks{display:none}.hero{grid-template-columns:1fr;padding:75px 0 60px;gap:32px}.profile-card{max-width:480px}.about-grid{grid-template-columns:1fr}.skills-grid{grid-template-columns:repeat(2,1fr)}}
+    @media(max-width:560px){.wrap{width:min(100% - 28px,var(--max))}.skills-grid,.projects{grid-template-columns:1fr}.role-card{grid-template-columns:1fr;gap:8px}.contact{padding:25px;display:block}.contact-actions{margin-top:22px}.hero{min-height:0}section{padding:58px 0}}
+  </style>
+</head>
+<body>
+<header><div class="wrap"><nav>
+  <a class="brand" href="#home">PK<span>.</span></a>
+  <div class="navlinks"><a href="#about">About</a><a href="#skills">Skills</a><a href="#projects">Projects</a><a href="#experience">Experience</a><a href="#contact">Contact</a></div>
+  <a class="btn secondary" href="#contact">Let's talk ↗</a>
+</nav></div></header>
+<main>
+  <div class="wrap hero" id="home">
+    <div>
+      <div class="eyebrow">Full Stack Developer · India</div>
+      <h1>Building useful products with <span class="gradient">thoughtful technology.</span></h1>
+      <p class="lead">I'm Pradeep Kumar, a developer focused on building mobile and full-stack applications — from intuitive Flutter experiences to API integrations and backend-connected workflows.</p>
+      <div class="actions"><a class="btn" href="#projects">Explore my work ↘</a><a class="btn secondary" href="#contact">Get in touch</a></div>
+    </div>
+    <aside class="profile-card">
+      <div class="avatar">PK</div><h3>Pradeep Kumar</h3><p>Full Stack Developer</p>
+      <div class="quickstats">
+        <div class="stat"><strong>5+ yrs</strong><span>Flutter experience</span></div>
+        <div class="stat"><strong>40+</strong><span>Projects delivered</span></div>
+        <div class="stat"><strong>Mobile</strong><span>App development</span></div>
+        <div class="stat"><strong>APIs</strong><span>Integration & workflows</span></div>
+      </div>
+    </aside>
+  </div>
+
+  <section id="about"><div class="wrap">
+    <div class="section-head"><div class="kicker">A little about me</div><h2>From product idea to working application.</h2></div>
+    <div class="about-grid">
+      <p class="about-copy">I’m a software developer with around five years of Flutter development experience and hands-on involvement across full project workflows. I work on mobile application architecture, API integration, backend-connected features, debugging, testing and release preparation.</p>
+      <div class="highlight">I enjoy solving practical engineering problems, improving app reliability and collaborating across the development lifecycle to deliver features that work well for real users.</div>
+    </div>
+    <div class="chips"><span class="chip">Problem solving</span><span class="chip">End-to-end delivery</span><span class="chip">API integration</span><span class="chip">Mobile architecture</span><span class="chip">Debugging & testing</span></div>
+  </div></section>
+
+  <section id="skills"><div class="wrap">
+    <div class="section-head"><div class="kicker">Technical toolkit</div><h2>Skills & technologies</h2><p>A broad full-stack toolkit spanning application development, backend services, data, architecture, integrations and software delivery.</p></div>
+    <div class="skills-grid">
+      <article class="skill"><h3>01 · Programming Languages</h3><p>Dart, Java, JavaScript, Python (Basic), SQL.</p></article>
+      <article class="skill"><h3>02 · Frontend Development</h3><p>Flutter, Responsive UI/UX Development, HTML5, CSS3, JavaScript, Material Design, Cross-Platform Development, GetX State Management.</p></article>
+      <article class="skill"><h3>03 · Backend Development</h3><p>Java, Spring Boot, RESTful API Development, API Integration, Microservices Architecture, Authentication & Authorization, JWT & Token-Based Authentication, WebSocket, Real-Time Communication, Server-Side Business Logic.</p></article>
+      <article class="skill"><h3>04 · Database & Storage</h3><p>MySQL, Oracle Database, SQLite, Firebase Firestore, Database Design, Query Optimization, Local Database Management, Data Synchronization.</p></article>
+      <article class="skill"><h3>05 · Mobile Application Development</h3><p>Android & iOS Development, Flutter Architecture, Native SDK Integration, FCM Push Notifications, Deep Linking, Camera & Media Integration, Background Services, Offline-First Applications, App Store & Play Store Deployment.</p></article>
+      <article class="skill"><h3>06 · Software Architecture & Engineering</h3><p>System Design, Clean Architecture, MVC, MVVM, Modular Development, Design Patterns, Scalable Application Development, Performance Optimization, Code Reusability.</p></article>
+      <article class="skill"><h3>07 · DevOps & Development Tools</h3><p>Git, GitHub, Docker, CI/CD Pipelines, Android Studio, Xcode, VS Code, Postman, Firebase Console, Linux Basics, Build & Release Management.</p></article>
+      <article class="skill"><h3>08 · Testing & Quality Assurance</h3><p>Unit Testing, Integration Testing, API Testing, Debugging & Troubleshooting, Static Code Analysis, Performance Testing, Error Handling, Production Issue Resolution.</p></article>
+      <article class="skill"><h3>09 · Advanced Development</h3><p>Real-Time Data Processing, WebSocket Integration, Third-Party SDK Integration, Eye Tracking & Heatmap Analytics, OCR Integration, Video & Audio Processing, Offline Data Synchronization, Analytics & Event Tracking, Secure Data Handling.</p></article>
+      <article class="skill"><h3>10 · API & Integration Engineering</h3><p>API Architecture & Design, API Versioning, Swagger / OpenAPI, Third-Party API Integration, Request & Response Optimization, API Rate Limiting, Retry Mechanisms, JSON Serialization & Data Mapping.</p></article>
+      <article class="skill"><h3>11 · Cloud & Infrastructure</h3><p>Cloud Computing Fundamentals, AWS / Google Cloud Fundamentals, Server Deployment & Configuration, Nginx & Reverse Proxy, Environment Configuration, Logging & Monitoring, Server Troubleshooting.</p></article>
+      <article class="skill"><h3>12 · Security Engineering</h3><p>OAuth 2.0 Fundamentals, Role-Based Access Control (RBAC), Data Encryption, Secure API Authentication, Input Validation & Sanitization, Session Management, Secure Local Data Storage.</p></article>
+      <article class="skill"><h3>13 · Advanced System Design</h3><p>High-Level Design (HLD), Low-Level Design (LLD), Distributed Systems Fundamentals, Scalability & Load Balancing, Caching Strategies (Redis), Database Transactions & Concurrency, Event-Driven Architecture, Fault Tolerance & Reliability.</p></article>
+      <article class="skill"><h3>14 · Digital Marketing & Campaigns</h3><p>Meta Ads (Facebook & Instagram), Google Ads (AdWords), Campaign Planning & Management, Audience Targeting, Retargeting, Conversion Tracking, Meta Pixel, Analytics Integration, App Install Campaigns, Campaign Performance Analysis.</p></article>
+      <article class="skill"><h3>15 · Mobile App Monetization</h3><p>Google AdMob Integration, Banner Ads, Interstitial Ads, Rewarded Ads, Ad Mediation Fundamentals, In-App Advertising, Ad Revenue Optimization, App Monetization Strategies.</p></article>
+      <article class="skill"><h3>16 · SaaS & Product Development</h3><p>SaaS Product Development, MVP Development, Multi-Tenant Architecture Fundamentals, Admin Dashboard Development, Subscription & Billing Integration, Role-Based User Management, Product Architecture & Planning, Third-Party SaaS Integrations, Scalable Business Applications.</p></article>
+      <article class="skill"><h3>17 · UI/UX & Product Design</h3><p>Figma, Wireframing & Prototyping, UI Design Systems, User Flow Design, Responsive Web Design, Dashboard & Admin Panel Design, User-Centered Design.</p></article>
+    </div>
+  </div></section>
+
+  <section id="projects"><div class="wrap">
+    <div class="section-head"><div class="kicker">Selected work</div><h2>Projects I'm Currently Handling</h2><p>Mobile apps, APIs and backend-connected products. A selection of projects spanning Flutter apps, REST API integration, authentication, offline data sync and release management. Descriptions are kept high-level to respect product and company confidentiality.</p></div>
+    <div class="projects">
+      <article class="project"><div class="project-top"><span class="kicker">Research platform</span><span>01</span></div><h3>Capacity Eye</h3><p>A research and participant-engagement mobile application. Worked on authentication, offline data workflows, survey experiences, forum functionality, notifications and app reliability.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">GetX</span><span class="chip">REST APIs</span><span class="chip">SQLite</span><span class="chip">Auth & data sync</span></div></article>
+      <article class="project"><div class="project-top"><span class="kicker">Survey application</span><span>02</span></div><h3>Opinion Bureau</h3><p>Contributed to survey-app experiences, signup and profile flows, verification journeys, media capture, deep linking and cross-platform fixes.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">Firebase</span><span class="chip">AppsFlyer</span><span class="chip">iOS & Android</span></div></article>
+      <article class="project"><div class="project-top"><span class="kicker">Operations app</span><span>03</span></div><h3>SSM App</h3><p>Worked on a Smart Survey Management application with configurable onboarding requirements, OTP verification, profile information and device-permission workflows.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">REST APIs</span><span class="chip">Dynamic configuration</span><span class="chip">OTP & auth flows</span></div></article>
+      <article class="project"><div class="project-top"><span class="kicker">Moderator application</span><span>04</span></div><h3>Capacity Moderator</h3><p>Contributed to a dedicated moderator app for managing research activities and participant interactions, including iOS build and release preparation.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">iOS</span><span class="chip">App Store</span></div></article>
+      <article class="project"><div class="project-top"><span class="kicker">Survey application</span><span>05</span></div><h3>SurveyKovech App</h3><p>Currently handling development and maintenance of the SurveyKovech survey application. Details are kept high-level to respect product confidentiality.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">iOS & Android</span></div></article>
+      <article class="project"><div class="project-top"><span class="kicker">Survey application</span><span>06</span></div><h3>SurveyPRO App</h3><p>Currently handling development and maintenance of the SurveyPRO survey application. Details are kept high-level to respect product confidentiality.</p><div class="chips"><span class="chip">Flutter</span><span class="chip">iOS & Android</span></div></article>
+    </div>
+  </div></section>
+
+  <section id="experience"><div class="wrap">
+    <div class="section-head"><div class="kicker">Professional journey</div><h2>Experience & responsibilities</h2></div>
+    <div class="timeline">
+      <article class="role-card"><div class="date">Professional experience</div><div><h3>Flutter / Full Stack Development</h3><p>Building and maintaining production-focused mobile applications; taking ownership of features across planning, implementation, API integration, debugging, testing and release support. Collaborating with backend, QA, product and management stakeholders to deliver complete project work.</p></div></article>
+    </div>
+  </div></section>
+
+  <section id="contact"><div class="wrap"><div class="contact">
+    <div><div class="kicker">Have a project in mind?</div><h2>Let's build something valuable.</h2><p>I'm open to professional opportunities, collaborations and interesting product challenges.</p></div>
+    <div class="contact-actions"><a class="btn" href="mailto:pradeepkumarofficiallydev@gmail.com">Email me ↗</a><a class="btn secondary" href="https://github.com/pradeepkumarofficiallydev" target="_blank" rel="noreferrer">GitHub ↗</a></div>
+  </div></div></section>
+</main>
+<footer><div class="wrap foot"><span>© <span id="year"></span> Pradeep Kumar. All rights reserved.</span><span>Designed & built with care.</span></div></footer>
+<script>document.getElementById('year').textContent = new Date().getFullYear();</script>
+</body>
+</html>
